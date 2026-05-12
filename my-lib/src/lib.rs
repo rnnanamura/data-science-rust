@@ -1,3 +1,6 @@
+mod iterators;
+mod pattern_matching;
+
 use std::fmt::Debug;
 use std::ops::{Add, Mul};
 
